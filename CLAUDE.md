@@ -12,8 +12,7 @@ bun run dev              # Vite dev server with HMR
 bun run build            # tsc -b (typecheck) + vite build → dist/
 bun run preview          # serve the production build
 bun run lint             # eslint .
-bun run install-font-split  # fetch the cn-font-split binary (needed once before build)
-bun run pre-build        # frozen-lockfile install + install-font-split (what CI runs)
+bun run pre-build        # frozen-lockfile install (what CI runs)
 ```
 
 There is no test suite and no test runner configured.

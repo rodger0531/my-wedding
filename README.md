@@ -66,17 +66,9 @@ bun run lint
 
 Runs ESLint on the project.
 
-### Font Split (for Chinese font optimization)
-
-```sh
-bun run install-font-split
-```
-
-Runs [cn-font-split](https://github.com/ccqgithub/cn-font-split) to optimize font loading.
-
 ### Additional Scripts
 
-- `bun run pre-build`: Installs dependencies and runs font split before build (used in CI)
+- `bun run pre-build`: Installs dependencies from the frozen lockfile (used in CI)
 
 ## Main Dependencies
 
