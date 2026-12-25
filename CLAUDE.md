@@ -11,7 +11,7 @@ bun install              # install deps
 bun run dev              # Vite dev server with HMR
 bun run build            # tsc -b (typecheck) + vite build → dist/
 bun run preview          # serve the production build
-bun run lint             # eslint .
+bun run lint             # oxlint
 bun run pre-build        # frozen-lockfile install (what CI runs)
 ```
 

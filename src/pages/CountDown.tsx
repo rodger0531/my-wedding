@@ -33,6 +33,7 @@ const CountDown = () => {
   const { t, i18n } = useTranslation()
   const { isEnglish } = useLanguage()
 
+  // oxlint-disable-next-line react/purity -- read the clock again on every render
   const currentDate = new Date()
   const hasWeddingStarted = currentDate > WEDDING_DATE
   const isWeddingFinished = currentDate > WEDDING_FINISH_DATE

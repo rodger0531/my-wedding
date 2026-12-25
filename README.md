@@ -8,7 +8,7 @@ This is a modern wedding website built with React, TypeScript, Vite, and Bun. It
 - Animated transitions and effects (framer-motion)
 - Firebase analytics integration
 - Responsive design and custom font themes
-- Linting and formatting with ESLint and Prettier
+- Linting and formatting with oxlint and Prettier
 
 ## Features
 
@@ -18,7 +18,7 @@ This is a modern wedding website built with React, TypeScript, Vite, and Bun. It
 - 🔥 Analytics with [Firebase](https://firebase.google.com/)
 - 🅰️ Font optimization using [vite-plugin-font](https://github.com/feat-agency/vite-plugin-font) and [cn-font-split](https://github.com/ccqgithub/cn-font-split)
 - 🖼️ Animated transitions and effects with [framer-motion](https://www.framer.com/motion/)
-- 🧹 Linting and formatting with ESLint and Prettier
+- 🧹 Linting and formatting with oxlint and Prettier
 - 🗂️ Responsive design, custom font themes, and optimized assets
 
 ## Getting Started
@@ -64,7 +64,7 @@ Locally preview the production build.
 bun run lint
 ```
 
-Runs ESLint on the project.
+Runs oxlint on the project.
 
 ### Additional Scripts
 
@@ -82,21 +82,21 @@ Runs ESLint on the project.
 
 ## Dev Dependencies
 
-- ESLint, Prettier, prettier-plugin-organize-imports
+- oxlint, Prettier, prettier-plugin-organize-imports
 - @vitejs/plugin-react-swc
 - vite-plugin-font
-- typescript, typescript-eslint
+- typescript (6 for the Prettier plugin, 7 as `tsc`)
 
 ## Tooling & Configuration
 
 - **Vite** with [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react-swc) and [vite-plugin-font](https://github.com/feat-agency/vite-plugin-font)
-- **ESLint** with Prettier, React Hooks, and Vite plugin configs
+- **oxlint** with TypeScript and React Hooks rules
 - **TypeScript**
 - **Bun** for fast scripting and package management
 - **Firebase Hosting** and GitHub Actions for CI/CD
 
 - **Vite config:** see `vite.config.ts` for plugins and aliases
-- **ESLint config:** see `eslint.config.js` for rules and extensions
+- **oxlint config:** see `.oxlintrc.json` for rules
 - **TypeScript config:** see `tsconfig*.json`
 
 ## Project Structure
@@ -113,7 +113,7 @@ Runs ESLint on the project.
 - `public/` — Static assets and fonts
 - `index.html` — Main HTML entry
 - `vite.config.ts` — Vite configuration
-- `eslint.config.js` — ESLint configuration
+- `.oxlintrc.json` — oxlint configuration
 - `firebase.json` — Firebase hosting config
 - `.github/workflows/` — CI/CD workflows for Firebase and GitHub Pages
 
@@ -129,7 +129,7 @@ Runs ESLint on the project.
 ## Configuration
 
 - **Vite config:** see `vite.config.ts` for plugins and aliases
-- **ESLint config:** see `eslint.config.js` for rules and extensions
+- **oxlint config:** see `.oxlintrc.json` for rules
 - **TypeScript config:** see `tsconfig*.json`
 
 ---
